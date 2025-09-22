@@ -92,7 +92,7 @@ const Home = () => {
 
 
             {cardData[activeTab] && cardData[activeTab].length > 0 ? (
-                <div className="grid grid-cols-3 gap-x-16 gap-y-6 mb-2">
+                <div className="grid lg:grid-cols-3 md:grid-cols-2 gap-x-16 gap-y-6 mb-2">
                     {cardData[activeTab].map((item, idx) => (
                         <ProductCard key={idx} icon={item.icon} />
                     ))}
