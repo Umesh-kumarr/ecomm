@@ -2,11 +2,11 @@ import React, { useState } from 'react';
 import ProductCard from '../components/productCard';
 import shoes from "../assets/shoes.svg";
 import imagePro1 from "../assets/prod.svg";
-import imagePro2 from "../assets/imageProduct2.svg";
-import imagePro3 from "../assets/imageProduct3.svg";
-import imagePro4 from "../assets/imageProduct4.svg";
-import imagePro5 from "../assets/imageProduct5.svg";
-import imagePro6 from "../assets/imageProduct6.svg";
+import imagePro2 from "../assets/prod2.svg";
+import imagePro3 from "../assets/prod3.svg";
+import imagePro4 from "../assets/prod4.svg";
+import imagePro5 from "../assets/prod5.svg";
+import imagePro6 from "../assets/prod6.svg";
 
 
 const cardData = {
