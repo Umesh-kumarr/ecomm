@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import ProductCard from '../components/productCard';
 import shoes from "../assets/shoes.svg";
-import imagePro1 from "../assets/imageproduct.svg";
+import imagePro1 from "../assets/prod.svg";
 import imagePro2 from "../assets/imageProduct2.svg";
 import imagePro3 from "../assets/imageProduct3.svg";
 import imagePro4 from "../assets/imageProduct4.svg";
