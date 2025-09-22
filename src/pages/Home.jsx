@@ -40,8 +40,8 @@ const Home = () => {
                 </div>
             </div>
 
-            <div class="p-4 bg-gray-100 text-black rounded h-14 flex items-center justify-between">
-                <div class="flex items-center space-x-30">
+            <div className="p-4 bg-gray-100 text-black rounded h-14 flex items-center justify-between">
+                <div className="flex items-center space-x-30">
                     <span>13 Items</span>
                     <div className="flex items-center space-x-2">
                         <label htmlFor="show" className="text-sm font-medium">
@@ -75,19 +75,42 @@ const Home = () => {
                 </div>
 
 
-                <div class="flex items-center space-x-4 text-blue-500">
+                <div className="flex items-center space-x-4 text-blue-500">
                     <button>
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 0h6v6h-6v-6z" />
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            className="w-5 h-5"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                        >
+                            <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                strokeWidth="2"
+                                d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 0h6v6h-6v-6z"
+                            />
                         </svg>
                     </button>
 
                     <button>
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            className="w-5 h-5"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                        >
+                            <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                strokeWidth="2"
+                                d="M4 6h16M4 12h16M4 18h16"
+                            />
                         </svg>
                     </button>
                 </div>
+
             </div>
 
 
