@@ -7,8 +7,8 @@ import facebook from "../assets/facebook.svg";
 
 const Footer = () => {
     return (
-        <footer className="grid grid-rows-1 bg-[#BCDEFF] text-[#22262A] text-center p-4 pt-20">
-            <div className="grid grid-cols-1 md:grid-cols-3 items-center gap-40 mx-auto max-w-4/5 w-full text-left mb-20">
+        <footer className="bg-[#BCDEFF] text-[#22262A] text-center p-4 pt-20">
+            <div className="grid grid-cols-1 sm:grid-cols-3 items-center gap-40 mx-auto max-w-4/5 w-full text-left mb-20">
                 <div className="max-w-56">
                     <div className="flex items-center">
                         <img src={icon2} alt="logo" className="mr-2" />

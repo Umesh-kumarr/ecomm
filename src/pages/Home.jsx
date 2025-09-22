@@ -41,20 +41,37 @@ const Home = () => {
             </div>
 
             <div class="p-4 bg-gray-100 text-black rounded h-14 flex items-center justify-between">
-                <div class="flex items-center space-x-6">
+                <div class="flex items-center space-x-30">
                     <span>13 Items</span>
-                    <div class="flex items-center">
-                        <span class="mr-2">Sort By</span>
-                        <select class="bg-transparent border-none appearance-none focus:outline-none cursor-pointer">
+                    <div className="flex items-center space-x-2">
+                        <label htmlFor="show" className="text-sm font-medium">
+                            Sort by
+                        </label>
+                        <select
+                            id="show"
+                            className="px-3 py-1.5 border border-gray-300 rounded-md bg-white text-sm cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-400"
+                        >
                             <option>Name</option>
+                            <option>24</option>
+                            <option>36</option>
+                            <option>48</option>
                         </select>
                     </div>
-                    <div class="flex items-center">
-                        <span class="mr-2">Show</span>
-                        <select class="bg-transparent border-none appearance-none focus:outline-none cursor-pointer">
+                    <div className="flex items-center space-x-2">
+                        <label htmlFor="show" className="text-sm font-medium">
+                            Show
+                        </label>
+                        <select
+                            id="show"
+                            className="px-3 py-1.5 border border-gray-300 rounded-md bg-white text-sm cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-400"
+                        >
                             <option>12</option>
+                            <option>24</option>
+                            <option>36</option>
+                            <option>48</option>
                         </select>
                     </div>
+
                 </div>
 
 
@@ -85,12 +102,12 @@ const Home = () => {
             )}
 
 
-            <div className="flex justify-center space-x-4 bg-[#f6f7f8] p-4 rounded-lg">
-                <button className="px-3 py-1 rounded hover:bg-blue-100">1</button>
-                <button className="px-3 py-1 rounded hover:bg-blue-100">2</button>
-                <button className="px-3 py-1 rounded bg-[#33A0FF] text-white">3</button> {/* Active */}
-                <button className="px-3 py-1 rounded hover:bg-blue-100">4</button>
-                <button className="px-3 py-1 rounded hover:bg-blue-100">5</button>
+            <div className="flex justify-center space-x-12 bg-[#f6f7f8] rounded-lg">
+                <button className="px-7.5 py-5 rounded hover:bg-blue-100">1</button>
+                <button className="px-7 py-5 rounded hover:bg-blue-100">2</button>
+                <button className="px-7 py-5 rounded bg-[#33A0FF] text-white">3</button>
+                <button className="px-7 py-5 rounded hover:bg-blue-100">4</button>
+                <button className="px-7 py-5 rounded hover:bg-blue-100">5</button>
             </div>
 
         </div>
